@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="ja">
+
+  <head>
+    <meta charset="utf-8">
+    <title>ビカンテック倉敷粒江店 お問い合わせページ</title>
+    <meta name="description" content="">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <link rel="shortcut icon" href="img/favicon.png">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@100..900&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/ress/dist/ress.min.css">
+    <link rel="stylesheet" href="css/style.css">
+  </head>
+
+  <body>
+    <header>
+      <div class="header-left">
+        <h1 class="site-title"><a href="index.html"><img src="./img/header-logo.png" alt="Becantec"></a></h1>
+      </div>
+
+      <div class="header-right">
+        <ul>
+          <li><a href="index.html">TOP</a></li>
+          <li><a href="about.html">ビカン工法</a></li>
+          <li><a href="company.html">会社概要</a></li>
+          <li><a href="contact.html" class="open">お問い合わせ</a></li>
+        </ul>
+      </div>
+
+      <div class="toggle-btn">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+      <div id="mask"></div>
+    </header>
+
+    <main>
+      <section class="contact-page">
+        <div class="wrapper">
+          <h2 class="section-title">
+            <span class="section-title-en">Contact</span>
+            <span class="section-title-ja">お問い合わせ</span>
+          </h2>
+
+          <p>【メールフォームでのお問い合わせ】</p>
+          <p>以下の項目にご入力の上、送信ボタンをクリックしてください。</p>
+          <p>お問い合わせいただきました内容につきましては、お客様の同意なく第三者に開示・提供することはございません。</p>
+
+          <p class="qa-link">下記に<a href="#qa">よくあるご質問</a>をまとめてありますので、ご参照ください。</p>
+
+          <form action="" method="post" class="contact-form">
+
+            <div class="form-item">
+              <label class="form-label" for="user_name">お名前</label>
+              <input type="text" name="user_name" id="user_name" class="form-input" required>
+            </div>
+
+            <div class="form-item">
+              <label class="form-label" for="user_kana">フリガナ</label>
+              <input type="text" name="user_kana" id="user_kana" class="form-input" required>
+            </div>
+
+            <div class="form-item">
+              <label class="form-label" for="user_tel">お電話番号</label>
+              <input type="tel" name="user_tel" id="user_tel" class="form-input" required>
+            </div>
+
+            <div class="form-item">
+              <label class="form-label" for="user_mail">メールアドレス</label>
+              <input type="email" name="user_mail" id="user_mail" class="form-input" required>
+            </div>
+
+            <div class="form-item">
+              <p class="form-label">お問い合わせの種類</p>
+              <div class="form-radio-group">
+                <label><input type="radio" name="kinds" value="現地調査・見積もり依頼" checked>現地調査・見積もり依頼</label>
+                <label><input type="radio" name="kinds" value="清掃に関するお問い合わせ">清掃に関するお問い合わせ</label>
+                <label><input type="radio" name="kinds" value="その他のお問い合わせ">その他のお問い合わせ</label>
+              </div>
+            </div>
+
+            <div class="form-item">
+              <label class="form-label" for="message">お問い合わせ内容</label>
+              <textarea name="message" id="message" class="form-textarea" required></textarea>
+            </div>
+
+            <div class="form-btn-container">
+              <input type="submit" value="送信する" class="submit-btn">
+            </div>
+
+          </form>
+        </div>
+      </section>
+
+      <section id="qa" class="contact-qa">
+        <div class="wrapper">
+          <h2 class="section-title">
+            <span class="section-title-en">Q&A</span>
+            <span class="section-title-ja">よくあるご質問</span>
+          </h2>
+
+          <div class="qa-text">
+            <div class="qa-contant">
+              <p>Q.外壁にコケが生えていますが、コケは取れますか？</p>
+              <p>A.コケは植物ですので、使用する特殊洗剤は植物には反応しない為、人の手により除去が必要となります。</p>
+              <p class="linebreak">実際にコケかどうかの判断も致しますので一度ご相談ください。</p>
+            </div>
+
+            <div class="qa-contant">
+              <p>Q.建物の外壁全体がかびているのですが、高いところも大丈夫ですか？</p>
+              <p>A.出来るだけ足場なしでの施工行いますが、現場を確認させて頂き、</p>
+              <p class="linebreak">施工上危険が伴うおそれがある場合は足場を組んでの施工をさせていただきます。</p>
+            </div>
+
+            <div class="qa-contant">
+              <p>Q.建物の内部のクロスにカビが生えていますが除去は可能ですか？</p>
+              <p>A.内部のクロスのカビも除去出来ます。</p>
+            </div>
+
+            <div class="qa-contant">
+              <p>Q.シーリング目地やお風呂のホースのカビは取れますか？</p>
+              <p>A.カビは、柔らかいシーリングには汚れを引っ張り、内部に「色素沈着」を起こします。</p>
+              <p class="linebreak">カビは除去されていますが中に引っ張られたその汚れ（色素沈着）は取れません。</p>
+            </div>
+
+            <div class="qa-contant">
+              <p>Q.墓石やコンクリートブロック塀の汚れは落ちますか？</p>
+              <p>A.建物内外全ての素材(繊維系以外)に対応できます。</p>
+            </div>
+
+            <div class="qa-contant">
+              <p>Q.価格はいくらぐらいでしょうか？</p>
+              <p>A.まずは現場を見させていただいたうえで、見積もりいたします。</p>
+              <p class="linebreak">見積もりは無料ですので、お気軽にお問合せ下さい。</p>
+            </div>
+
+            <div class="qa-contant">
+              <p>Q.希望の予算でクリーニングはできますか？</p>
+              <p>A.お客様のご予算に合わせて施工内容をご提案させていただきます。</p>
+              <p class="linebreak">家全体ではなく、床のみ・壁のみなど部分施工が可能ですので安心してお任せください。</p>
+            </div>
+
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <a href="#" class="to-top"></a>
+      <div class="wrapper">
+        <div class="footer-left">
+          <p class="footer-name">ビカンテック倉敷粒江店</p>
+          <p class="footer-adress">〒710-0034<br>岡山県倉敷市粒江2707-3</p>
+          <p>営業時間：9：00～18：00</p>
+          <p>定休日なし</p>
+        </div>
+
+        <ul class="footer-right">
+          <li><a href="index.html">TOP</a></li>
+          <li><a href="about.html">ビカン工法</a></li>
+          <li><a href="company.html">会社概要</a></li>
+          <li><a href="contact.html">お問い合わせ</a></li>
+        </ul>
+      </div>
+    </footer>
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+
+</html>
